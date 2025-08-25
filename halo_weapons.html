@@ -1,0 +1,400 @@
+<html>
+<head>
+<title>Halo Flashpoint Weapons</title>
+<style> .page { page-break-after: always; } #search { width: 300px; } .suggestion { cursor: pointer; } </style>
+<script> 
+function searchWeapons() { 
+    var input = document.getElementById("search"); 
+    var filter = input.value.toLowerCase(); 
+    var suggestions = document.getElementById("suggestions"); 
+    suggestions.innerHTML = ""; 
+    weapons.forEach(function(weapon, index) { 
+        if (weapon.toLowerCase().includes(filter)) { 
+            var div = document.createElement("div"); 
+            div.innerText = weapon; 
+            div.classList.add("suggestion"); 
+            div.onclick = function() { 
+                window.location.hash = "#weapon" + index; 
+                suggestions.innerHTML = ""; 
+                input.value = ""; 
+            }; 
+            suggestions.appendChild(div); 
+        } 
+    }); 
+} 
+var weapons = ['S7 Sniper Rifle', 'Brute Shot [Ranged]', 'Brute Shot [Close Combat]', 'Skewer', 'Mangler [Ranged]', 'Mangler [Close Combat]', 'Shock Rifle', 'Ravager [Ranged 1]', 'Ravager [Ranged 2]', 'Ravager [Close Combat]', 'Sentinel Beam', 'Disruptor', 'Dynamo Grenade', 'Spike Grenade', 'Mauler [Ranged]', 'Mauler [Close Combat]', 'Brute Shot [Ranged]', 'Brute Shot [Close Combat]', 'Stalker Rifle', 'M6 Spartan Laser', 'Heatwave', 'Needle Rifle', 'Plasma Repeater', 'M6G Magnum', 'Energy Sword [Ranged]', 'Energy Sword [Close Combat]', 'Gravity Hammer [Ranged]', 'Gravity Hammer [Close Combat]', 'M41 SPNKr', 'BR75 Battle Rifle', 'Covenant Carbine', 'Focus Rifle', 'Fuel Rod Gun', 'Spike Rifle [Ranged]', 'Spike Rifle [Close Combat]', 'M45 Shotgun', 'Plasma Launcher', 'M392 DMR', 'H-165 Target Locator', 'Concussion Rifle', 'MLRS-2 Hydra', 'VK78 Commando', 'Plasma Rifle', 'M319 Grenade Launcher [A]', 'M319 Grenade Launcher [B]', 'CQS48 Bulldog', 'Cindershot', 'Pulse Carbine', 'Needler', 'MA40 Assualt Rifle', 'M11 Combat Knife', 'Energy Dagger']; 
+</script>
+</head>
+<body>
+<h1>Halo Flashpoint Weapons</h1>
+<input type="text" id="search" onkeyup="searchWeapons()" placeholder="Search for weapon...">
+<div id="suggestions"></div>
+<h2>Index</h2>
+<ul>
+<li><a href="#weapon0">S7 Sniper Rifle</a></li>
+<li><a href="#weapon1">Brute Shot [Ranged]</a></li>
+<li><a href="#weapon2">Brute Shot [Close Combat]</a></li>
+<li><a href="#weapon3">Skewer</a></li>
+<li><a href="#weapon4">Mangler [Ranged]</a></li>
+<li><a href="#weapon5">Mangler [Close Combat]</a></li>
+<li><a href="#weapon6">Shock Rifle</a></li>
+<li><a href="#weapon7">Ravager [Ranged 1]</a></li>
+<li><a href="#weapon8">Ravager [Ranged 2]</a></li>
+<li><a href="#weapon9">Ravager [Close Combat]</a></li>
+<li><a href="#weapon10">Sentinel Beam</a></li>
+<li><a href="#weapon11">Disruptor</a></li>
+<li><a href="#weapon12">Dynamo Grenade</a></li>
+<li><a href="#weapon13">Spike Grenade</a></li>
+<li><a href="#weapon14">Mauler [Ranged]</a></li>
+<li><a href="#weapon15">Mauler [Close Combat]</a></li>
+<li><a href="#weapon16">Brute Shot [Ranged]</a></li>
+<li><a href="#weapon17">Brute Shot [Close Combat]</a></li>
+<li><a href="#weapon18">Stalker Rifle</a></li>
+<li><a href="#weapon19">M6 Spartan Laser</a></li>
+<li><a href="#weapon20">Heatwave</a></li>
+<li><a href="#weapon21">Needle Rifle</a></li>
+<li><a href="#weapon22">Plasma Repeater</a></li>
+<li><a href="#weapon23">M6G Magnum</a></li>
+<li><a href="#weapon24">Energy Sword [Ranged]</a></li>
+<li><a href="#weapon25">Energy Sword [Close Combat]</a></li>
+<li><a href="#weapon26">Gravity Hammer [Ranged]</a></li>
+<li><a href="#weapon27">Gravity Hammer [Close Combat]</a></li>
+<li><a href="#weapon28">M41 SPNKr</a></li>
+<li><a href="#weapon29">BR75 Battle Rifle</a></li>
+<li><a href="#weapon30">Covenant Carbine</a></li>
+<li><a href="#weapon31">Focus Rifle</a></li>
+<li><a href="#weapon32">Fuel Rod Gun</a></li>
+<li><a href="#weapon33">Spike Rifle [Ranged]</a></li>
+<li><a href="#weapon34">Spike Rifle [Close Combat]</a></li>
+<li><a href="#weapon35">M45 Shotgun</a></li>
+<li><a href="#weapon36">Plasma Launcher</a></li>
+<li><a href="#weapon37">M392 DMR</a></li>
+<li><a href="#weapon38">H-165 Target Locator</a></li>
+<li><a href="#weapon39">Concussion Rifle</a></li>
+<li><a href="#weapon40">MLRS-2 Hydra</a></li>
+<li><a href="#weapon41">VK78 Commando</a></li>
+<li><a href="#weapon42">Plasma Rifle</a></li>
+<li><a href="#weapon43">M319 Grenade Launcher [A]</a></li>
+<li><a href="#weapon44">M319 Grenade Launcher [B]</a></li>
+<li><a href="#weapon45">CQS48 Bulldog</a></li>
+<li><a href="#weapon46">Cindershot</a></li>
+<li><a href="#weapon47">Pulse Carbine</a></li>
+<li><a href="#weapon48">Needler</a></li>
+<li><a href="#weapon49">MA40 Assualt Rifle</a></li>
+<li><a href="#weapon50">M11 Combat Knife</a></li>
+<li><a href="#weapon51">Energy Dagger</a></li>
+</ul>
+<div class="page" id="weapon0">
+<h2>S7 Sniper Rifle</h2>
+<p><strong>Range:</strong> R7</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- ESD (1): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.<br>- Sniper Scope: When using this weapon, you may make either a normal short action SHOOT (which gains no extra bonus) or a long action SHOOT (which gains a +2 dice modifier to the RANGED test and headshots occur on rolls of 7 or 8).</p>
+</div>
+<div class="page" id="weapon1">
+<h2>Brute Shot [Ranged]</h2>
+<p><strong>Range:</strong> R5</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Blast: Before the damage and other effects of this weapon have been resolved, the models in all cubes adjacent to the explosion (in all directions) have 1 energy shield depleted.<br>- ESD (1): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Frag (4): After rolling to hit with a weapon using the Explosive or Grenade keywords, roll a (n) dice 4+ test (X) for the strength of the attack (no modifiers or rerolls allowed). All models in the target cube (enemy and friendly) must roll separately for their 3 dice SURVIVE test (X). If Frag has more successes, the difference is the number of hits caused to that model. If tied or SURVIVE has more, nothing happens to that model. All surviving models in the target cube are thrown 1 cube in a random direction and are then pinned.<br>- Grenade: Grenades are thrown using a SHOOT action. Choose a target cube within range. If you do not have LOS, both the shooting and target models are treated as if in cover. If there is no LOS at all, imagine a view from directly above. Roll a 3 dice RANGED test (1) with no modifiers or rerolls allowed. Success means the grenade has landed in the target cube. Failure requires a scatter roll to determine which cube the grenade detonates in. A grenade will bounce off solid walls.</p>
+</div>
+<div class="page" id="weapon2">
+<h2>Brute Shot [Close Combat]</h2>
+<p><strong>Range:</strong> CC</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.<br>- Smash (1): This model gains +n dice when performing a FIGHT test.</p>
+</div>
+<div class="page" id="weapon3">
+<h2>Skewer</h2>
+<p><strong>Range:</strong> R5</p>
+<p><strong>AP:</strong> 3</p>
+<p><strong>Keywords:</strong><br>- Knockback: When a model using this weapon makes a RANGED or FIGHT test and rolls more successes than the target, the target is forced into an adjacent cube on the same level. If it is unclear which cube the target moves into, roll a dice to randomly determine the destination.<br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.<br>- Long: A normal SHOOT action made with this weapon is a long action. A blaze away SHOOT action with a Rapid Fire weapon is still a short action.<br>- Optics: This weapon adds a +1 die modifier to SHOOT actions. Headshots occur on rolls of 7 and 8. This keyword may not be used when using the Rapid Fire keyword to make a blaze away SHOOT action.</p>
+</div>
+<div class="page" id="weapon4">
+<h2>Mangler [Ranged]</h2>
+<p><strong>Range:</strong> R3</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Knockback: When a model using this weapon makes a RANGED or FIGHT test and rolls more successes than the target, the target is forced into an adjacent cube on the same level. If it is unclear which cube the target moves into, roll a dice to randomly determine the destination.</p>
+</div>
+<div class="page" id="weapon5">
+<h2>Mangler [Close Combat]</h2>
+<p><strong>Range:</strong> CC</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.</p>
+</div>
+<div class="page" id="weapon6">
+<h2>Shock Rifle</h2>
+<p><strong>Range:</strong> R6</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Blast: Before the damage and other effects of this weapon have been resolved, the models in all cubes adjacent to the explosion (in all directions) have 1 energy shield depleted.<br>- ESD (2): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Sniper Scope: When using this weapon, you may make either a normal short action SHOOT (which gains no extra bonus) or a long action SHOOT (which gains a +2 dice modifier to the RANGED test and headshots occur on rolls of 7 or 8).</p>
+</div>
+<div class="page" id="weapon7">
+<h2>Ravager [Ranged 1]</h2>
+<p><strong>Range:</strong> R6</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Rapid Fire: A model using this weapon may choose to fire it normally, or blaze away with a SHOOT action. There are no benefits from crouching for either the shooter or the target during blaze away. The Optics keyword has no effect when making a blaze away roll. ARMOUR and ARMOUR PIERCING are not applicable.</p>
+</div>
+<div class="page" id="weapon8">
+<h2>Ravager [Ranged 2]</h2>
+<p><strong>Range:</strong> R5</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Blast: Before the damage and other effects of this weapon have been resolved, the models in all cubes adjacent to the explosion (in all directions) have 1 energy shield depleted.<br>- ESD (1): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Grenade: Grenades are thrown using a SHOOT action. Choose a target cube within range. If you do not have LOS, both the shooting and target models are treated as if in cover. If there is no LOS at all, imagine a view from directly above. Roll a 3 dice RANGED test (1) with no modifiers or rerolls allowed. Success means the grenade has landed in the target cube. Failure requires a scatter roll to determine which cube the grenade detonates in. A grenade will bounce off solid walls.<br>- Implosion (5): After rolling to hit with this weapon using the Explosive or Grenade keyword, roll a (n) dice 4+ test (X) for the strength of the attack (no modifiers or rerolls). All models in the target cube must roll a 3 dice SURVIVE test (X). If Implosion has more successes, the difference in number of successes is the number of hits caused. If tied or SURVIVE has more, nothing happens.<br>- Long: A normal SHOOT action made with this weapon is a long action. A blaze away SHOOT action with a Rapid Fire weapon is still a short action.</p>
+</div>
+<div class="page" id="weapon9">
+<h2>Ravager [Close Combat]</h2>
+<p><strong>Range:</strong> CC</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.</p>
+</div>
+<div class="page" id="weapon10">
+<h2>Sentinel Beam</h2>
+<p><strong>Range:</strong> R6</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Continuous Fire: When this weapon is used in a ranged test, it benefits from Weight of Fire (2). At the end of the action, the model using this weapon must make a 3 dice SURVIVE test (2). If it fails, it takes 1 wound (no armour or energy shields).<br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.</p>
+</div>
+<div class="page" id="weapon11">
+<h2>Disruptor</h2>
+<p><strong>Range:</strong> R3</p>
+<p><strong>AP:</strong> -</p>
+<p><strong>Keywords:</strong><br>- ESD (1): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Rapid Fire: A model using this weapon may choose to fire it normally, or blaze away with a SHOOT action. There are no benefits from crouching for either the shooter or the target during blaze away. The Optics keyword has no effect when making a blaze away roll. ARMOUR and ARMOUR PIERCING are not applicable.</p>
+</div>
+<div class="page" id="weapon12">
+<h2>Dynamo Grenade</h2>
+<p><strong>Range:</strong> R4</p>
+<p><strong>AP:</strong> -</p>
+<p><strong>Keywords:</strong><br>- EMP: No description found in the provided rules summary.<br>- Grenade: Grenades are thrown using a SHOOT action. Choose a target cube within range. If you do not have LOS, both the shooting and target models are treated as if in cover. If there is no LOS at all, imagine a view from directly above. Roll a 3 dice RANGED test (1) with no modifiers or rerolls allowed. Success means the grenade has landed in the target cube. Failure requires a scatter roll to determine which cube the grenade detonates in. A grenade will bounce off solid walls.<br>- Implosion (3): After rolling to hit with this weapon using the Explosive or Grenade keyword, roll a (n) dice 4+ test (X) for the strength of the attack (no modifiers or rerolls). All models in the target cube must roll a 3 dice SURVIVE test (X). If Implosion has more successes, the difference in number of successes is the number of hits caused. If tied or SURVIVE has more, nothing happens.<br>- One-Use: This item or weapon may be used only once.</p>
+</div>
+<div class="page" id="weapon13">
+<h2>Spike Grenade</h2>
+<p><strong>Range:</strong> R3</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Frag (4): After rolling to hit with a weapon using the Explosive or Grenade keywords, roll a (n) dice 4+ test (X) for the strength of the attack (no modifiers or rerolls allowed). All models in the target cube (enemy and friendly) must roll separately for their 3 dice SURVIVE test (X). If Frag has more successes, the difference is the number of hits caused to that model. If tied or SURVIVE has more, nothing happens to that model. All surviving models in the target cube are thrown 1 cube in a random direction and are then pinned.<br>- Grenade: Grenades are thrown using a SHOOT action. Choose a target cube within range. If you do not have LOS, both the shooting and target models are treated as if in cover. If there is no LOS at all, imagine a view from directly above. Roll a 3 dice RANGED test (1) with no modifiers or rerolls allowed. Success means the grenade has landed in the target cube. Failure requires a scatter roll to determine which cube the grenade detonates in. A grenade will bounce off solid walls.<br>- One-Use: This item or weapon may be used only once.<br>- Sticky: If 2 or more successes are rolled when making the RANGED test to throw this grenade, it will deplete 1 energy shield from the target model.</p>
+</div>
+<div class="page" id="weapon14">
+<h2>Mauler [Ranged]</h2>
+<p><strong>Range:</strong> R2</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- ESD (1): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Knockback: When a model using this weapon makes a RANGED or FIGHT test and rolls more successes than the target, the target is forced into an adjacent cube on the same level. If it is unclear which cube the target moves into, roll a dice to randomly determine the destination.<br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.</p>
+</div>
+<div class="page" id="weapon15">
+<h2>Mauler [Close Combat]</h2>
+<p><strong>Range:</strong> CC</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br></p>
+</div>
+<div class="page" id="weapon16">
+<h2>Brute Shot [Ranged]</h2>
+<p><strong>Range:</strong> R5</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Blast: Before the damage and other effects of this weapon have been resolved, the models in all cubes adjacent to the explosion (in all directions) have 1 energy shield depleted.<br>- ESD (1): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Frag (4): After rolling to hit with a weapon using the Explosive or Grenade keywords, roll a (n) dice 4+ test (X) for the strength of the attack (no modifiers or rerolls allowed). All models in the target cube (enemy and friendly) must roll separately for their 3 dice SURVIVE test (X). If Frag has more successes, the difference is the number of hits caused to that model. If tied or SURVIVE has more, nothing happens to that model. All surviving models in the target cube are thrown 1 cube in a random direction and are then pinned.<br>- Grenade: Grenades are thrown using a SHOOT action. Choose a target cube within range. If you do not have LOS, both the shooting and target models are treated as if in cover. If there is no LOS at all, imagine a view from directly above. Roll a 3 dice RANGED test (1) with no modifiers or rerolls allowed. Success means the grenade has landed in the target cube. Failure requires a scatter roll to determine which cube the grenade detonates in. A grenade will bounce off solid walls.</p>
+</div>
+<div class="page" id="weapon17">
+<h2>Brute Shot [Close Combat]</h2>
+<p><strong>Range:</strong> CC</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.<br>- Smash (1): This model gains +n dice when performing a FIGHT test.</p>
+</div>
+<div class="page" id="weapon18">
+<h2>Stalker Rifle</h2>
+<p><strong>Range:</strong> R6</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Sniper Scope: When using this weapon, you may make either a normal short action SHOOT (which gains no extra bonus) or a long action SHOOT (which gains a +2 dice modifier to the RANGED test and headshots occur on rolls of 7 or 8).</p>
+</div>
+<div class="page" id="weapon19">
+<h2>M6 Spartan Laser</h2>
+<p><strong>Range:</strong> R7</p>
+<p><strong>AP:</strong> 4</p>
+<p><strong>Keywords:</strong><br>- Lethal (2): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.<br>- Long: A normal SHOOT action made with this weapon is a long action. A blaze away SHOOT action with a Rapid Fire weapon is still a short action.<br>- Optics: This weapon adds a +1 die modifier to SHOOT actions. Headshots occur on rolls of 7 and 8. This keyword may not be used when using the Rapid Fire keyword to make a blaze away SHOOT action.<br>- Weight of Fire (2): This model may reroll (n) dice when making RANGED tests. Weight of Fire is cumulative; if more than 1 Weight of Fire modifier applies to the test, add together the (n) value from each source.</p>
+</div>
+<div class="page" id="weapon20">
+<h2>Heatwave</h2>
+<p><strong>Range:</strong> R4</p>
+<p><strong>AP:</strong> -</p>
+<p><strong>Keywords:</strong><br>- ESD (2): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.</p>
+</div>
+<div class="page" id="weapon21">
+<h2>Needle Rifle</h2>
+<p><strong>Range:</strong> R6</p>
+<p><strong>AP:</strong> -</p>
+<p><strong>Keywords:</strong><br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.<br>- Optics: This weapon adds a +1 die modifier to SHOOT actions. Headshots occur on rolls of 7 and 8. This keyword may not be used when using the Rapid Fire keyword to make a blaze away SHOOT action.<br>- Rapid Fire: A model using this weapon may choose to fire it normally, or blaze away with a SHOOT action. There are no benefits from crouching for either the shooter or the target during blaze away. The Optics keyword has no effect when making a blaze away roll. ARMOUR and ARMOUR PIERCING are not applicable.</p>
+</div>
+<div class="page" id="weapon22">
+<h2>Plasma Repeater</h2>
+<p><strong>Range:</strong> R5</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- ESD (1): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Weight of Fire (1): This model may reroll (n) dice when making RANGED tests. Weight of Fire is cumulative; if more than 1 Weight of Fire modifier applies to the test, add together the (n) value from each source.</p>
+</div>
+<div class="page" id="weapon23">
+<h2>M6G Magnum</h2>
+<p><strong>Range:</strong> R3</p>
+<p><strong>AP:</strong> -</p>
+<p><strong>Keywords:</strong><br>- Optics: This weapon adds a +1 die modifier to SHOOT actions. Headshots occur on rolls of 7 and 8. This keyword may not be used when using the Rapid Fire keyword to make a blaze away SHOOT action.<br>- Rapid Fire: A model using this weapon may choose to fire it normally, or blaze away with a SHOOT action. There are no benefits from crouching for either the shooter or the target during blaze away. The Optics keyword has no effect when making a blaze away roll. ARMOUR and ARMOUR PIERCING are not applicable.</p>
+</div>
+<div class="page" id="weapon24">
+<h2>Energy Sword [Ranged]</h2>
+<p><strong>Range:</strong> R1</p>
+<p><strong>AP:</strong> 3</p>
+<p><strong>Keywords:</strong><br>- ESD (1): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Lunge: This weapon profile is used with a SHOOT action, but can only benefit from the clear shot and high ground modifiers. The test is made with the user’s FIGHT instead of RANGED.</p>
+</div>
+<div class="page" id="weapon25">
+<h2>Energy Sword [Close Combat]</h2>
+<p><strong>Range:</strong> CC</p>
+<p><strong>AP:</strong> 3</p>
+<p><strong>Keywords:</strong><br>- ESD (2): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.</p>
+</div>
+<div class="page" id="weapon26">
+<h2>Gravity Hammer [Ranged]</h2>
+<p><strong>Range:</strong> R1</p>
+<p><strong>AP:</strong> -</p>
+<p><strong>Keywords:</strong><br>- Knockback: When a model using this weapon makes a RANGED or FIGHT test and rolls more successes than the target, the target is forced into an adjacent cube on the same level. If it is unclear which cube the target moves into, roll a dice to randomly determine the destination.<br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.<br>- Lunge: This weapon profile is used with a SHOOT action, but can only benefit from the clear shot and high ground modifiers. The test is made with the user’s FIGHT instead of RANGED.</p>
+</div>
+<div class="page" id="weapon27">
+<h2>Gravity Hammer [Close Combat]</h2>
+<p><strong>Range:</strong> CC</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- ESD (1): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Knockback: When a model using this weapon makes a RANGED or FIGHT test and rolls more successes than the target, the target is forced into an adjacent cube on the same level. If it is unclear which cube the target moves into, roll a dice to randomly determine the destination.<br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.<br>- Smash (1): This model gains +n dice when performing a FIGHT test.</p>
+</div>
+<div class="page" id="weapon28">
+<h2>M41 SPNKr</h2>
+<p><strong>Range:</strong> R6</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Blast: Before the damage and other effects of this weapon have been resolved, the models in all cubes adjacent to the explosion (in all directions) have 1 energy shield depleted.<br>- ESD (2): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Explosive: When using this weapon, perform a SHOOT action which must target a cube in LOS; you do not need to target a specific model. Roll a 3 dice RANGED test (1) with no modifiers or rerolls. If successful, the target cube is hit. If failed, make a scatter roll to determine which adjacent cube on the same level is hit instead. Explosive weapons will not bounce off solid walls, but affect whichever cube the scatter roll indicates. Then resolve the type of attack on the affected cube.<br>- Frag (5): After rolling to hit with a weapon using the Explosive or Grenade keywords, roll a (n) dice 4+ test (X) for the strength of the attack (no modifiers or rerolls allowed). All models in the target cube (enemy and friendly) must roll separately for their 3 dice SURVIVE test (X). If Frag has more successes, the difference is the number of hits caused to that model. If tied or SURVIVE has more, nothing happens to that model. All surviving models in the target cube are thrown 1 cube in a random direction and are then pinned.<br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.<br>- Two-Uses: This item or weapon may be used twice.</p>
+</div>
+<div class="page" id="weapon29">
+<h2>BR75 Battle Rifle</h2>
+<p><strong>Range:</strong> R5</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Optics: This weapon adds a +1 die modifier to SHOOT actions. Headshots occur on rolls of 7 and 8. This keyword may not be used when using the Rapid Fire keyword to make a blaze away SHOOT action.<br>- Rapid Fire: A model using this weapon may choose to fire it normally, or blaze away with a SHOOT action. There are no benefits from crouching for either the shooter or the target during blaze away. The Optics keyword has no effect when making a blaze away roll. ARMOUR and ARMOUR PIERCING are not applicable.<br>- Weight of Fire (1): This model may reroll (n) dice when making RANGED tests. Weight of Fire is cumulative; if more than 1 Weight of Fire modifier applies to the test, add together the (n) value from each source.</p>
+</div>
+<div class="page" id="weapon30">
+<h2>Covenant Carbine</h2>
+<p><strong>Range:</strong> R6</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Knockback: When a model using this weapon makes a RANGED or FIGHT test and rolls more successes than the target, the target is forced into an adjacent cube on the same level. If it is unclear which cube the target moves into, roll a dice to randomly determine the destination.<br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.<br>- Optics: This weapon adds a +1 die modifier to SHOOT actions. Headshots occur on rolls of 7 and 8. This keyword may not be used when using the Rapid Fire keyword to make a blaze away SHOOT action.</p>
+</div>
+<div class="page" id="weapon31">
+<h2>Focus Rifle</h2>
+<p><strong>Range:</strong> R6</p>
+<p><strong>AP:</strong> -</p>
+<p><strong>Keywords:</strong><br>- Continuous Fire: When this weapon is used in a ranged test, it benefits from Weight of Fire (2). At the end of the action, the model using this weapon must make a 3 dice SURVIVE test (2). If it fails, it takes 1 wound (no armour or energy shields).<br>- ESD (2): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Long: A normal SHOOT action made with this weapon is a long action. A blaze away SHOOT action with a Rapid Fire weapon is still a short action.<br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.<br>- Optics: This weapon adds a +1 die modifier to SHOOT actions. Headshots occur on rolls of 7 and 8. This keyword may not be used when using the Rapid Fire keyword to make a blaze away SHOOT action.</p>
+</div>
+<div class="page" id="weapon32">
+<h2>Fuel Rod Gun</h2>
+<p><strong>Range:</strong> R4</p>
+<p><strong>AP:</strong> 2</p>
+<p><strong>Keywords:</strong><br>- Blast: Before the damage and other effects of this weapon have been resolved, the models in all cubes adjacent to the explosion (in all directions) have 1 energy shield depleted.<br>- ESD (1): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Explosive: When using this weapon, perform a SHOOT action which must target a cube in LOS; you do not need to target a specific model. Roll a 3 dice RANGED test (1) with no modifiers or rerolls. If successful, the target cube is hit. If failed, make a scatter roll to determine which adjacent cube on the same level is hit instead. Explosive weapons will not bounce off solid walls, but affect whichever cube the scatter roll indicates. Then resolve the type of attack on the affected cube.<br>- Frag (5): After rolling to hit with a weapon using the Explosive or Grenade keywords, roll a (n) dice 4+ test (X) for the strength of the attack (no modifiers or rerolls allowed). All models in the target cube (enemy and friendly) must roll separately for their 3 dice SURVIVE test (X). If Frag has more successes, the difference is the number of hits caused to that model. If tied or SURVIVE has more, nothing happens to that model. All surviving models in the target cube are thrown 1 cube in a random direction and are then pinned.<br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.</p>
+</div>
+<div class="page" id="weapon33">
+<h2>Spike Rifle [Ranged]</h2>
+<p><strong>Range:</strong> R3</p>
+<p><strong>AP:</strong> -</p>
+<p><strong>Keywords:</strong><br>- Knockback: When a model using this weapon makes a RANGED or FIGHT test and rolls more successes than the target, the target is forced into an adjacent cube on the same level. If it is unclear which cube the target moves into, roll a dice to randomly determine the destination.<br>- Rapid Fire: A model using this weapon may choose to fire it normally, or blaze away with a SHOOT action. There are no benefits from crouching for either the shooter or the target during blaze away. The Optics keyword has no effect when making a blaze away roll. ARMOUR and ARMOUR PIERCING are not applicable.<br>- Weight of Fire (1): This model may reroll (n) dice when making RANGED tests. Weight of Fire is cumulative; if more than 1 Weight of Fire modifier applies to the test, add together the (n) value from each source.</p>
+</div>
+<div class="page" id="weapon34">
+<h2>Spike Rifle [Close Combat]</h2>
+<p><strong>Range:</strong> CC</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.</p>
+</div>
+<div class="page" id="weapon35">
+<h2>M45 Shotgun</h2>
+<p><strong>Range:</strong> R3</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- ESD (1): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Knockback: When a model using this weapon makes a RANGED or FIGHT test and rolls more successes than the target, the target is forced into an adjacent cube on the same level. If it is unclear which cube the target moves into, roll a dice to randomly determine the destination.<br>- Lethal (2): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.</p>
+</div>
+<div class="page" id="weapon36">
+<h2>Plasma Launcher</h2>
+<p><strong>Range:</strong> R5</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Frag (4): After rolling to hit with a weapon using the Explosive or Grenade keywords, roll a (n) dice 4+ test (X) for the strength of the attack (no modifiers or rerolls allowed). All models in the target cube (enemy and friendly) must roll separately for their 3 dice SURVIVE test (X). If Frag has more successes, the difference is the number of hits caused to that model. If tied or SURVIVE has more, nothing happens to that model. All surviving models in the target cube are thrown 1 cube in a random direction and are then pinned.<br>- Grenade: Grenades are thrown using a SHOOT action. Choose a target cube within range. If you do not have LOS, both the shooting and target models are treated as if in cover. If there is no LOS at all, imagine a view from directly above. Roll a 3 dice RANGED test (1) with no modifiers or rerolls allowed. Success means the grenade has landed in the target cube. Failure requires a scatter roll to determine which cube the grenade detonates in. A grenade will bounce off solid walls.<br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.<br>- Sticky: If 2 or more successes are rolled when making the RANGED test to throw this grenade, it will deplete 1 energy shield from the target model.</p>
+</div>
+<div class="page" id="weapon37">
+<h2>M392 DMR</h2>
+<p><strong>Range:</strong> R6</p>
+<p><strong>AP:</strong> -</p>
+<p><strong>Keywords:</strong><br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.<br>- Optics: This weapon adds a +1 die modifier to SHOOT actions. Headshots occur on rolls of 7 and 8. This keyword may not be used when using the Rapid Fire keyword to make a blaze away SHOOT action.</p>
+</div>
+<div class="page" id="weapon38">
+<h2>H-165 Target Locator</h2>
+<p><strong>Range:</strong> R6</p>
+<p><strong>AP:</strong> -</p>
+<p><strong>Keywords:</strong><br>- Blast: Before the damage and other effects of this weapon have been resolved, the models in all cubes adjacent to the explosion (in all directions) have 1 energy shield depleted.<br>- Explosive: When using this weapon, perform a SHOOT action which must target a cube in LOS; you do not need to target a specific model. Roll a 3 dice RANGED test (1) with no modifiers or rerolls. If successful, the target cube is hit. If failed, make a scatter roll to determine which adjacent cube on the same level is hit instead. Explosive weapons will not bounce off solid walls, but affect whichever cube the scatter roll indicates. Then resolve the type of attack on the affected cube.<br>- Frag (6): After rolling to hit with a weapon using the Explosive or Grenade keywords, roll a (n) dice 4+ test (X) for the strength of the attack (no modifiers or rerolls allowed). All models in the target cube (enemy and friendly) must roll separately for their 3 dice SURVIVE test (X). If Frag has more successes, the difference is the number of hits caused to that model. If tied or SURVIVE has more, nothing happens to that model. All surviving models in the target cube are thrown 1 cube in a random direction and are then pinned.<br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.<br>- Long: A normal SHOOT action made with this weapon is a long action. A blaze away SHOOT action with a Rapid Fire weapon is still a short action.<br>- Two-Uses: This item or weapon may be used twice.</p>
+</div>
+<div class="page" id="weapon39">
+<h2>Concussion Rifle</h2>
+<p><strong>Range:</strong> R5</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Blast: Before the damage and other effects of this weapon have been resolved, the models in all cubes adjacent to the explosion (in all directions) have 1 energy shield depleted.<br>- ESD (1): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Frag (4): After rolling to hit with a weapon using the Explosive or Grenade keywords, roll a (n) dice 4+ test (X) for the strength of the attack (no modifiers or rerolls allowed). All models in the target cube (enemy and friendly) must roll separately for their 3 dice SURVIVE test (X). If Frag has more successes, the difference is the number of hits caused to that model. If tied or SURVIVE has more, nothing happens to that model. All surviving models in the target cube are thrown 1 cube in a random direction and are then pinned.<br>- Grenade: Grenades are thrown using a SHOOT action. Choose a target cube within range. If you do not have LOS, both the shooting and target models are treated as if in cover. If there is no LOS at all, imagine a view from directly above. Roll a 3 dice RANGED test (1) with no modifiers or rerolls allowed. Success means the grenade has landed in the target cube. Failure requires a scatter roll to determine which cube the grenade detonates in. A grenade will bounce off solid walls.</p>
+</div>
+<div class="page" id="weapon40">
+<h2>MLRS-2 Hydra</h2>
+<p><strong>Range:</strong> R4</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- ESD (1): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Explosive: When using this weapon, perform a SHOOT action which must target a cube in LOS; you do not need to target a specific model. Roll a 3 dice RANGED test (1) with no modifiers or rerolls. If successful, the target cube is hit. If failed, make a scatter roll to determine which adjacent cube on the same level is hit instead. Explosive weapons will not bounce off solid walls, but affect whichever cube the scatter roll indicates. Then resolve the type of attack on the affected cube.<br>- Frag (4): After rolling to hit with a weapon using the Explosive or Grenade keywords, roll a (n) dice 4+ test (X) for the strength of the attack (no modifiers or rerolls allowed). All models in the target cube (enemy and friendly) must roll separately for their 3 dice SURVIVE test (X). If Frag has more successes, the difference is the number of hits caused to that model. If tied or SURVIVE has more, nothing happens to that model. All surviving models in the target cube are thrown 1 cube in a random direction and are then pinned.<br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.</p>
+</div>
+<div class="page" id="weapon41">
+<h2>VK78 Commando</h2>
+<p><strong>Range:</strong> R6</p>
+<p><strong>AP:</strong> -</p>
+<p><strong>Keywords:</strong><br>- Optics: This weapon adds a +1 die modifier to SHOOT actions. Headshots occur on rolls of 7 and 8. This keyword may not be used when using the Rapid Fire keyword to make a blaze away SHOOT action.<br>- Rapid Fire: A model using this weapon may choose to fire it normally, or blaze away with a SHOOT action. There are no benefits from crouching for either the shooter or the target during blaze away. The Optics keyword has no effect when making a blaze away roll. ARMOUR and ARMOUR PIERCING are not applicable.</p>
+</div>
+<div class="page" id="weapon42">
+<h2>Plasma Rifle</h2>
+<p><strong>Range:</strong> R4</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Continuous Fire: When this weapon is used in a ranged test, it benefits from Weight of Fire (2). At the end of the action, the model using this weapon must make a 3 dice SURVIVE test (2). If it fails, it takes 1 wound (no armour or energy shields).<br>- ESD (1): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Rapid Fire: A model using this weapon may choose to fire it normally, or blaze away with a SHOOT action. There are no benefits from crouching for either the shooter or the target during blaze away. The Optics keyword has no effect when making a blaze away roll. ARMOUR and ARMOUR PIERCING are not applicable.</p>
+</div>
+<div class="page" id="weapon43">
+<h2>M319 Grenade Launcher [A]</h2>
+<p><strong>Range:</strong> R4</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- Frag (5): After rolling to hit with a weapon using the Explosive or Grenade keywords, roll a (n) dice 4+ test (X) for the strength of the attack (no modifiers or rerolls allowed). All models in the target cube (enemy and friendly) must roll separately for their 3 dice SURVIVE test (X). If Frag has more successes, the difference is the number of hits caused to that model. If tied or SURVIVE has more, nothing happens to that model. All surviving models in the target cube are thrown 1 cube in a random direction and are then pinned.<br>- Grenade: Grenades are thrown using a SHOOT action. Choose a target cube within range. If you do not have LOS, both the shooting and target models are treated as if in cover. If there is no LOS at all, imagine a view from directly above. Roll a 3 dice RANGED test (1) with no modifiers or rerolls allowed. Success means the grenade has landed in the target cube. Failure requires a scatter roll to determine which cube the grenade detonates in. A grenade will bounce off solid walls.</p>
+</div>
+<div class="page" id="weapon44">
+<h2>M319 Grenade Launcher [B]</h2>
+<p><strong>Range:</strong> R4</p>
+<p><strong>AP:</strong> -</p>
+<p><strong>Keywords:</strong><br>- Blast: Before the damage and other effects of this weapon have been resolved, the models in all cubes adjacent to the explosion (in all directions) have 1 energy shield depleted.<br>- EMP: No description found in the provided rules summary.<br>- Frag (3): After rolling to hit with a weapon using the Explosive or Grenade keywords, roll a (n) dice 4+ test (X) for the strength of the attack (no modifiers or rerolls allowed). All models in the target cube (enemy and friendly) must roll separately for their 3 dice SURVIVE test (X). If Frag has more successes, the difference is the number of hits caused to that model. If tied or SURVIVE has more, nothing happens to that model. All surviving models in the target cube are thrown 1 cube in a random direction and are then pinned.<br>- Grenade: Grenades are thrown using a SHOOT action. Choose a target cube within range. If you do not have LOS, both the shooting and target models are treated as if in cover. If there is no LOS at all, imagine a view from directly above. Roll a 3 dice RANGED test (1) with no modifiers or rerolls allowed. Success means the grenade has landed in the target cube. Failure requires a scatter roll to determine which cube the grenade detonates in. A grenade will bounce off solid walls.</p>
+</div>
+<div class="page" id="weapon45">
+<h2>CQS48 Bulldog</h2>
+<p><strong>Range:</strong> R2</p>
+<p><strong>AP:</strong> 2</p>
+<p><strong>Keywords:</strong><br>- Knockback: When a model using this weapon makes a RANGED or FIGHT test and rolls more successes than the target, the target is forced into an adjacent cube on the same level. If it is unclear which cube the target moves into, roll a dice to randomly determine the destination.<br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.</p>
+</div>
+<div class="page" id="weapon46">
+<h2>Cindershot</h2>
+<p><strong>Range:</strong> R4</p>
+<p><strong>AP:</strong> -</p>
+<p><strong>Keywords:</strong><br>- ESD (1): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Grenade: Grenades are thrown using a SHOOT action. Choose a target cube within range. If you do not have LOS, both the shooting and target models are treated as if in cover. If there is no LOS at all, imagine a view from directly above. Roll a 3 dice RANGED test (1) with no modifiers or rerolls allowed. Success means the grenade has landed in the target cube. Failure requires a scatter roll to determine which cube the grenade detonates in. A grenade will bounce off solid walls.<br>- Implosion (5): After rolling to hit with this weapon using the Explosive or Grenade keyword, roll a (n) dice 4+ test (X) for the strength of the attack (no modifiers or rerolls). All models in the target cube must roll a 3 dice SURVIVE test (X). If Implosion has more successes, the difference in number of successes is the number of hits caused. If tied or SURVIVE has more, nothing happens.<br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.</p>
+</div>
+<div class="page" id="weapon47">
+<h2>Pulse Carbine</h2>
+<p><strong>Range:</strong> R4</p>
+<p><strong>AP:</strong> 1</p>
+<p><strong>Keywords:</strong><br>- ESD (1): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.<br>- Weight of Fire (1): This model may reroll (n) dice when making RANGED tests. Weight of Fire is cumulative; if more than 1 Weight of Fire modifier applies to the test, add together the (n) value from each source.</p>
+</div>
+<div class="page" id="weapon48">
+<h2>Needler</h2>
+<p><strong>Range:</strong> R3</p>
+<p><strong>AP:</strong> -</p>
+<p><strong>Keywords:</strong><br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.<br>- Rapid Fire: A model using this weapon may choose to fire it normally, or blaze away with a SHOOT action. There are no benefits from crouching for either the shooter or the target during blaze away. The Optics keyword has no effect when making a blaze away roll. ARMOUR and ARMOUR PIERCING are not applicable.<br>- Weight of Fire (1): This model may reroll (n) dice when making RANGED tests. Weight of Fire is cumulative; if more than 1 Weight of Fire modifier applies to the test, add together the (n) value from each source.</p>
+</div>
+<div class="page" id="weapon49">
+<h2>MA40 Assualt Rifle</h2>
+<p><strong>Range:</strong> R4</p>
+<p><strong>AP:</strong> -</p>
+<p><strong>Keywords:</strong><br>- Rapid Fire: A model using this weapon may choose to fire it normally, or blaze away with a SHOOT action. There are no benefits from crouching for either the shooter or the target during blaze away. The Optics keyword has no effect when making a blaze away roll. ARMOUR and ARMOUR PIERCING are not applicable.<br>- Weight of Fire (2): This model may reroll (n) dice when making RANGED tests. Weight of Fire is cumulative; if more than 1 Weight of Fire modifier applies to the test, add together the (n) value from each source.</p>
+</div>
+<div class="page" id="weapon50">
+<h2>M11 Combat Knife</h2>
+<p><strong>Range:</strong> CC</p>
+<p><strong>AP:</strong> 2</p>
+<p><strong>Keywords:</strong><br>- ESD (1): When a model takes hits from a SHOOT or ASSAULT attack caused by this weapon, immediately deplete (n) energy shields from the target model. This happens before applying hits to armour or health.</p>
+</div>
+<div class="page" id="weapon51">
+<h2>Energy Dagger</h2>
+<p><strong>Range:</strong> CC</p>
+<p><strong>AP:</strong> 2</p>
+<p><strong>Keywords:</strong><br>- Lethal (1): A model that suffers wounds from this weapon (after applying shields and armour) takes (n) additional wounds (in total, not per wound suffered). Lethal is cumulative; if more than 1 Lethal modifier applies to the attack, add together the (n) values.</p>
+</div>
+</body>
+</html>
